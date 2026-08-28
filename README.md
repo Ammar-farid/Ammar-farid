@@ -1,6 +1,6 @@
 
 #  Hi , I'm AMMAR FARID
-**A passionate Full Stack Engineer || AI Engineer  **
+**A passionate Full Stack Engineer || AI Engineer**
 
 Email Me  **ammarfarid03@gmail.com** For Collaboration/Project or Anything Else. 
 
