@@ -1,10 +1,10 @@
 
 #  Hi , I'm AMMAR FARID
-**A passionate Full Stack Engineer || AI Engineer**
+**A passionate Full Stack Engineer || AI Engineer || Forward Deploy Engineer**
 
 Email Me  **ammarfarid03@gmail.com** For Collaboration/Project or Anything Else. 
 
--  **I’m currently working on:** Hostel Management System
+-  **I’m currently working on:** Multiple Projects
 -  **I’m currently learning:** Gen AI & Agentic AI
 -  **Pronouns:**  MR AMMAR FARID
 -  **Fun fact:** I Love Tech and Tech Love Me
